@@ -2,16 +2,20 @@
 
 /**
  * Crée une promesse immédiatement résolue avec un message.
+ * @param {string} message
+ * @returns {*}
  */
 export function createSignal(message) {
-  // TODO
+  return new Promise((resolve) => {
+    resolve(message);
+  });
 }
 
 /**
  * Retourne une valeur après un délai.
  */
 export function delayValue(value, delay) {
-  // TODO
+  return new Promise((resolve) => {});
 }
 
 /**
